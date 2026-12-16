@@ -22,8 +22,8 @@ export default function ItemDetail() {
         <p className="label">{item.category}</p>
         <h1>{item.name}</h1>
         <p>{item.description}</p>
-        <p>Cooking time: {item.time}</p>
-        <p>Difficulty: {item.difficulty}</p>
+        <p><b>Cooking time:</b> {item.time}</p>
+        <p><b>Difficulty:</b> {item.difficulty}</p>
       </div>
       <Link className="btn" to="/items">Back to the list</Link>
     </>
